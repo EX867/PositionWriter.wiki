@@ -3,6 +3,10 @@
 
 <br>
 
+### 2.0.0-3b (2017-9-11)
+* recreated repository (102 commits->1 commits)
+* this beta is alternative for 1b and 2b which is deleted.
+
 ### 2.0.0-1b (2017-8-18)
 * release first version of 2.0(buggy)
 <br>
