@@ -3,7 +3,7 @@
 
 <br>
 
-### 2.0.0-4b
+### 2.0.0-4b (2017-9-23)
 * add skin builder
 * add range command
 * add version check
