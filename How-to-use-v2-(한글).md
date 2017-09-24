@@ -163,7 +163,7 @@ Mc팩과 10x10팩을 다른쪽으로 변환해준다. 오류가 있는 줄은 �
 
 * **스킨빌더창**
 
-![스킨빌더창](http://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu16_ko.png)
+![스킨빌더창](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu16_ko.png)
 
 각 이미지 위치에 파일을 드래그앤 드롭 해넣으면 적용된다. 미리보기창은 완벽하지는 않지만 대충 어떤 모습일지 짐작할 수 있으며 버튼을 마우스로 눌러볼 수 있다.
 스킨빌더를 사용하기 위해서는 android.jar이 필요하다. 경로는 최상위 겅로/External 에 놓는것이 기본이며 이 경로는 Path.xml에서 변경할 수 있다.(현재는 상대경로만 가능해서 sdk를 설치했더라도 android.jar을 빼내어 복사해주어야 한다.)
