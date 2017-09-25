@@ -1,4 +1,5 @@
 > this is translation of Korean document. I am not good at English. Grammar can be incorrect!
+> correction is thank you.
 
 # How to use this software
 > *Some people do not use program because there is no manual. I don't want that!*
@@ -172,7 +173,7 @@ In current version(v2.0.0-4b), this is disabled because there is too much errors
 This is uncloud service for unitor, uploading and downloading unipack from unitor server.
 
 
-## 기본 단축키
+## Default shortcuts
 
 Keys not containing `Ctrl` not works when text editor is on focus. pressing `ResetFocus (Ctrl+T)` removes focus from text editor without pressing mouse.<br>
 *Shift+number shortcut from 1.4 is removed.*
