@@ -1,4 +1,4 @@
->> this is translation of korean document. I am not good at english. Grammar can be incorrect!
+> this is translation of Korean document. I am not good at English. Grammar can be incorrect!
 
 # How to use this software
 > *Some people do not use program because there is no manual. I don't want that!*
@@ -74,7 +74,7 @@ If "auto stop" is enabled, frame slider returns back to "last modified position"
 
 Play button also do pause. you can use "Rewind(r)" key to not pause and play again from start."
 
-오른쪽의 빠른 입력 버튼은 누르는거 이외에도 `PrintQ (Q)` 와 `PrintE (E)` 로 입력할수 있다. 저 내용물은 텍스트 에디터에서 일부분을 선택하고 `RegisterQ (Ctrl+Q)` 와 `RegisterE (Ctrl+E)` 를 눌러서 등록할 수 있다.
+You can print content of custom print button with `PrintQ (Q)` and `PrintE (E)` . To set their content, you can select and press `RegisterQ (Ctrl+Q)` and `RegisterE (Ctrl+E)` .
 
 In status bar, it shows events like save and error messages,
 
@@ -84,47 +84,45 @@ you can see other errors with clicking line which error is occurred.
 
 ### KeySound
 
-좌표출럭기는 원래 led 에디터기에 키사운드 지원은 led보다는 약하다. 하지만 유니팩을 만들기 위해서는 반드시 필요하기에 넣었다.
-키사운드는 유니팩 폴더를 드래그앤드롭해서 불러올수 있다.
+PositionWriter is originally led editor, so keySound is not that well supported...(I think.) but keySound is required in unipack, so I made it.  
+You cam load unipack keySound by drag and dropping unipack folder into keySound editor.
 
-![키사운드창](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu7_ko.png)
+![keySound editor](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu7_en.png)
 
-밑의 사운드와 led리스트는 선택된 버튼과 동기화된다.
+Sound and led list shows assigned sound files and led files of current selected button. (led file name does not have to be like `c y x loop` ).
 
-이상태에서 버튼에 사운드나 led를 추가하면 된다. 좌표출력기 내부의 파일뷰에서는 파일을 선택해서 하단의 리스트 또는 버튼으로 드래그하면 되는데 버튼으로 드래그할경우에는 선택된 파일이 음원인지 led인지를 내부에서 알아내어 맞는 장소에 추가된다.
-파일탐색기에서 드래그앤드롭을 해오는 경우에는 순서를 알수 없이 리스트 하단에 추가된다. (이름순 정렬이 아니다!)<br>
-<br>(이때 순서가 깨지는 이유를 모르니 해결이 불가능하다... ~~그냥 음원 한개씩 추가하자~~ )<br>
+You can add sound and led files into button. you can select from built in fileview, or also can drag and drop from file explorer. But if you drag multiple files from file explorer, its order is not be preserved.<br>
+(I don't know why...If you know, tell me. it is java awt DropListener.)<br>
 
-좌출 내부의 파일뷰에서는 음원파일은 더블클릭해 재생할수 있고 밑의 두 리스트의 항목도 더블클릭하면 재생해볼수 있다.
-Led리스트의 항목을 마우스 오른쪽버튼로 더블클릭하면 led탭으로 이동되며 해당 led가 로딩된다. 이전에 작업하던 led가 저장되지 않으니 주의.
-그리고 편집을 마치고 저장하면 키사운드탭으로 돌아가서 다시 로딩 버튼을 누르면 변경된 led를 적용할수 있다.
+You can double click and play sounds in built in fileview, and can play sounds and leds in sound and led list too.
+If you double click with right button on led list, that led will be loaded in led editor. It will not save previous led file automatically!(you have to save with `Save(Ctrl+S)` key.
+You can reload edited leds with pressing reload button.
 
-![사운드와 led가 추가된 상태](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu8_ko.png)
+![sounds and leds added](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu8_en.png)
 
-이때 패드버튼을 누르면 led와 사운드가 나오는데 재생하지 않고 선택만 하려면 마우스 우클릭으로 선택하면 된다.
+You can select pad button without playing it with right click.
 
-체인버튼을 누르면 다중매핑 번호들이 초기화된다.
+Pressing chain buttons resets multi mapping indexes.
 
-![loop번호](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu9_ko.png)
+![loop number edit](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu9_en.png)
 
-밑의 리스트들에서 파일을 선택하면 루프번호 편집이 가능하다. 0번은 버튼을 누른상태에서만 재생죈다.
+You can edit loop numbers with selecting file in sound and led list. loop number 0 plays sound or led when only you pressing the button.
 
-### 설정창
+### Settings
 
-![설정창](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu10_ko.png)
+![Settings](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu10_en.png)
 
-자동 로드를 활성화하면 좌출을 종료할때 열려있던 프로젝트가 다시 로딩된다.
+If auto reload is enabled, unipack which you edited last time will be reopened.
 
-입력모드는 위에서 설명한건 모두 기본 입력모드(자동입력모드)에 해당하는 내용이다. 1.x모드는 1.x모드 기본 입력모드인데 **2.0 시뮬레이션(?)에서는 `Shift+숫자` 단축키를 지원하지 않는다.**
+If ignore mc is enabled, PositionWriter will read unitor commands. Some of commands can be executed in keySound editor.
+<br>[see supported commands](https://github.com/EX867/PositionWriter/wiki/Commands)
 
-mc키워드 무시 옵션은 유니터용 팩을 로딩했을때 mc는 잘못된 명령이라고 나오는 오류를 무시하게 해주는 옵션이다. 좌출은 체인 라이팅이 없기때문에 mc명령들은 무시된다.
+After editing ButtonX or ButtonY or Chain, you have to press reload button on settings.
 
-버튼개수나 체인개수를 바꾼 후에는 적용버튼을 눌러야지만 적용된다.
+Midi device scan button is test function now. For now, you can only input with midi devices and its mapping will be done with coefficient values in `Midi.xml` . Its formula is `(MidiScale*(data-MidiStart)%MidiInterval,MidiScale*(data-MidiStart)/MidiInterval` ,data is input midi number.<br>
+~~I have no launchpad so I can't test it with launchpad.~~
 
-미디장치 스캔 버튼은 아직 제대로 지원하는 기능이 아니다. `Midi.xml` 에서 설정 가능한 간단한 수식으로 런치패드와 같은 연속적인 미디 번호를 가진 장비를 입력장치로 사용할수 있지만 미디 출력은 되지 않는다.<br>
-~~개발자가 런패가 없어서 안만들었다고 한다.~~
-
-### 다른 창들
+### Other frames you can see
 
 여기서부터는 좌출을 사용하다보면 만날 수 있는 다른 ui들에 대한 실명이다.
 
@@ -174,7 +172,8 @@ Mc팩과 10x10팩을 다른쪽으로 변환해준다. 오류가 있는 줄은 �
 
 ## 기본 단축키
 
-키를 눌렀을때 텍스트 에디터에 적히는 단축키들은 모두 텍스트를 편집중에 작동하지 않는다.
+키를 눌렀을때 텍스트 에디터에 적히는 단축키들은 모두 텍스트를 편집중에 작동하지 않는다.<br>
+*Shift+number shortcut from 1.4 is removed.*
 
 * `SelectAll (Ctrl+A)` : 모두 선택
 * `Copy (Ctrl+C)` : 복사
