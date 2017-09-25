@@ -201,7 +201,7 @@ Mc팩과 10x10팩을 다른쪽으로 변환해준다. 오류가 있는 줄은 �
 * `PrintE (E)` : `PrintE` 빠른 입력의 내용을 텍스트 에디터에 출력한다.
 * `StartFromCursor (Ctrl+1)` : 커서 위치에서 시작 옵션을 끄고 킨다.
 * `AutoStop (Ctrl+2)` : 자동 정지 옵션을 끄고 킨다.
-* `AutoInputUp (W)` : 색상 선택 커서를 위로 이동시킨다. default input에서만 사용할수 있다.
+* `AutoInputUp (W)` : 색상 선택 커서를 위로 이동시킨다.
 * `AutoInputDown (S)` : 색상 선택 커서를 아래로 이동시킨다.
 * `AutoInputLeft (A)` : 색상 선택 커서를 왼쪽으로 이동시킨다.
 * `AutoInputRight (D)` : 색상 선택 커서를 오른쪽으로 이동시킨다.
