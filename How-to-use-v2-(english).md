@@ -1,91 +1,86 @@
->> this is translation of korean document. Under construction.
+>> this is translation of korean document. I am not good at english. Grammar can be incorrect!
 
 # How to use this software
 > *Some people do not use program because there is no manual. I don't want that!*
 
 
-This is simple explanation of PositionWritrr 2.0. This document has 3 steps. They are UI, shortcuts, and other things.
+This is simple explanation of PositionWriter 2.0. This document has 3 steps. They are UI, shortcuts, and other things.
 
 ## UI
 PositionWriter has 3 frames. They are led editor, keySound editor, settings and they can found on right of window.
 
 ### KeyLED
 
-At first, there is nothing in led editor, you can load led file with dragging file from file explorer. Saving action overwrites loaded file. But if no file loaded(or no file exists in save psth), new file will created.
-Defsult save path is GlobalPath (Documents/PositionWriter)/Led_saved.
+At first, there is nothing in led editor, you can load led file with dragging file from file explorer. Saving action overwrites loaded file. But if no file loaded(or no file exists in save path), new file will created.
+Defsult save path is `GlobalPath(Documents/PositionWriter)/Led_saved` .
 
 ![led editor](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu1_en.png)
 
-사용자는 패드 버튼을 클릭해서 led 명령을 입력할수 있다.
-패드 버튼을 한번 누를 경우에는 몇 가지 방식으로 동작한다.
-이때 사용자는 3가지 모드중 하나를 선택할수 있다.(한개는 autoaplay이므로 제외.)
-모드는 설정창에서 변경할수 있다.
-각 모드에 대해 동작은 다음과 같다.
-* `default input` (autoinput)
-  1. 기본 행동 : `on [y] [x] [색]` 을 입력한다.
-  2. 한 프레임 내에 같은 좌표에 `on` 이 있을 경우 : 그 `on` 을 삭제한다.
-  3. 같은 좌표가 먼저 켜져 있었을 경우 : `off` 를 입력한다.
-  4. 한 프레임 내에 같은 좌표에 `off` 가 있을 경우 : 만약 입력하려는 색상이 `off` 이전의 것과 같은 경우, `off` 가 삭제된다. 아니라면
- `off` 가 삭제되고 `on` 이 입력된다.
-* `1.x input` (manualinput, 수동입력 모드) - 1.4버전의 기본 입력방식이다.
-  * 패드를 누르면 좌표가 찍힌다.
-  * 프린트 단축키로 미리 설정해져있는 `on` , `off` , `delay` 를 입력할수 있다.
+Users can enter led commands by pressing buttons.
+Users can select 3 input modes.(in settings, there are 4 modes but one is autoPlay, so excluded.)
+input modes work like this : 
+* `default input` (autoInput)
+  1. normally, it prints `on [y] [x] [html]` or `on [y] [x] auto [velocity]`.
+  2. if `on` exists on same frame, delete that on command.
+  3. if `on` exists before delay, prints `off` .
+  4. if 'off' exists on same frame, if that color is same with color before off, print `off`. else `off` will be deleted and `on` will be printed.
+* `1.x input` (manualInput) - this is input mode for PositionWriter 1.4
+  * prints `y x` on pressing pad button.
+  * you can print `on` , `off` , `delay` commands with default print shortcuts like o, f, d. (these shortcuts only can be used in manualInput, but you can modify it.)
 * `right off mode`
-  * 마우스 왼쪽버튼으로 `on` 명령어 입력
-  * 마우스 오른쪽버튼으로 `off` 명령어 입력
+  * prints `on` command on left click
+  * prints `off` command on right click
 
-이와 같이 복잡한 동작을 넣은 이유는 `on` 과 `off` 를 같은 버튼으로 조작할수 있게 하면서 생각하지 못했던 중복을 없애기 위해서이다.
-현재 버전에는 이 상황에 따른 동작을 비활성화하는 옵션이 없지만 업데이트를 하면서 넣을 생각이다.
+this input modes seems like very complicated, but it removes duplication. if you want to add input modes, just tell to me.
+(and for now, there is no way to print `on y x html vel` command without using text editor. if you have an idea, tell me.)
 
-여기서 색은 벨로시티 색과 html 색을 사용할 수 있는데, 현재 버전에서는 두개를 동시에 자동입력으로 입력할 수 없다. 두개를 모두 사용하려면 직접 입력하거나 나중에 일괄 바꾸기를 할 수 있다.
+Velocity and html color selector looks like this.
 
-벨로시티 선택창과 html색상 선택창은 다음과 같다.
+![veloity selector](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu2_en.png) ![html color selector](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu3_en.png)
 
-![vel창](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu2_ko.png)![html창](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu3_ko.png)
+You can only select one color in two selectors.
 
-html색상을 선택하면 벨로시티 선택창의 선택 기호가 없어지는 것을 볼 수 있다.
+If you don't like these or if you have to enter other commands like delay, you can use text editor.
 
-하지만 저런 몇가지 동작으로 모든 것을 할수는 없다. 특히 딜레이 명령은 시간을 직접 입력해야하다보니 저렇게 자동입력을 만들수가 없었다.
-그래서 텍스트 에디터가 있다.
+![text editor](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu4_en.png)
 
-![텍스트 에디터](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu4_ko.png)
+In find replace, you have to enter line change with `\n` ,back slash with `\\` like programming language string literals. 
+If calculating search is active, you have to enter `[` and `]` with `\[` and `\]` too.
 
-줄바꿈은 `\n` ,역슬래시는 `\\` 으로 적어야 한다.
-그리고 계산식 사용이 활성화되어있을 경우, `[` 와 `]` 도 `\[` 와 `\]` 로 적어주어야 한다.
+In calculating search, you can capture numbers with `[]` . I  put this instead of regex because regex is too complicated for this program I think...
+Capture area on find textbox requires boolean value and replace textbox requres integer values.  
+You can use operators like `+` `-` `*` `/` `%` (integer->integer) `>` `<` `>=` `<=` (integer->boolean) `&&` `||` (boolean->boolean) `==` (integer->integer or boolean->boolean)<br>
+and you can use parenthesis and `?:` (tenary operator, `boolean?integer:integer` ).
+Operator priority is same with c language.<br>
+Capture area on find can make new variables which contains captured value, and you can use them in replace. (one variable per capture area and it is required.)
+In replace, you can also use `index` and `frame` variable, those mean "what is this replace index" and "frame number of capturing area" and starts with 0.<br>
+For example, replacing `on [y>0] [x>0] auto [c>=0]` with `on [x] [y] auto [c]` makes led reverse with y=x(looks like y=-x - its coordinates are different).
 
-계산식은 `[]` 으로 숫자를 캡쳐할수 있는 기능인데, 찾기 칸의 `[]` 안에는 논리값이, 바꾸기 칸의 `[]` 안에는 정수값이 들어가야한다.
-연산자는 `+` `-` `*` `/` `%` (정수->정수) `>` `<` `>=` `<=` (정수->논리) `&&` `||` (논리->논리) `==` (정수->정수나 논리->논리)<br>
-그리고 괄호, `?:` (삼항 연산자, `논리?정수:정수` 처럼 사용한다.) 를 사용할수 있다.
-연산자 우선순위는 c언어와 같다.<br>
-찾기칸에는 각 `[]` 마다 다른 식별자를 사용함으로써 변수를 생성할수 있고, 이것을 바꾸기에 활용할수 있다. 
-바꾸기에서는 `index` 와 `frame` 변수를 추가로 사용할수 있는데 이것은 각각 "몇번째로 일치하는 내용인지"와 "그 캡쳐영역이 있는 줄의 프레임 번호"를 의미하고 0부터 시작한다.<br>
-예시로 `on [y>0] [x>0] auto [c>=0]` 을 `on [x] [y] auto [c]` 로 바꾸면 led가 y=x 방향(보이는거로는 y=-x)으로 뒤집힌다.
+For now, you cannot capture hex numbers...
 
-현재 버전에서는 계산식으로 헥사코드를 변경할 수 없지만 업데이트를 통해 헥사코드 지원도 추가할 예정이다.
+Text editor is always synchronized with pad buttons, if two are not same that is bug. please tell me. you can solve this in temporary way - cutting and pasting all text.
 
-그리고 텍스트 에디터는 거의 항상 패드버튼과 상태가 동기화 되어있지만 때로 패드버튼이 제대로 갱신이 안되는 경우가 있다. 이것은 오류이므로 개발자에게  상황을 포함한 오류제보를 해주기를 바라며 50줄 이상의 텍스트를 자르기 또는 붙이기 하는걸로 해결할수 있다.
+Next is frame controls.
 
-다음으로는 프레임 컨트롤을 살펴보자.
+![frame controls](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu5_en.png)
 
-![프레임 컨트롤](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu5_ko.png)
+If you enable "Input in frame", pressing pad buttons prints command in frame slider's position. If you have 3 frames but frame slider is in first frame, your input will printed in line before first delay.
 
-프레임 슬라이더 위치에 입력을 활성화하면 패드 버튼을 눌러서 입력하는 내용들이 프레임 슬라이더를 따라가게 된다. 총 프레임 개수가 3개여도 저게 활성화된 상태고 슬라이더가 첫번째 프레임에 가 있다면 패드버튼으로 입력한 명령은 첫번째 딜레이 앞으로 들어가게 된다.
+In frame slider, you can edit loop with mouse right click. Dragging mouse makes loop, and if you change direction in middle of dragging and pass first clicked position, loop will be removed. (explanation is so complicated...just try it.)
 
-프레임 슬라이더에서 루프는 마우스 우클릭으로 조작할수 있다. 한쪽 방향으로 드래그하면 루프가 설정되고, 드래그하는 방향을 바꿔서 처음 마우스를 누른 위치를 지나가서 떼면 루프가 해제된다.
+Upper half of "last modified position" means "start in cursor" else means "auto stop".
+If "start in cursor" is enabled, playing will be started in cursor position.
+If "auto stop" is enabled, frame slider returns back to "last modified position", you can also use `Stop(p)` shortcut to do that if auto stop is not enabled.
 
-마지막으로 입력한 위치의 위쪽 반은 커서위치에서시작, 아래 반은 자동정지가 활성화되었음을 의미한다.
-커서 위치에서 시작은 재생버튼을 눌렀을때 커서가 있는 위치에서 시작할건가를 의미하고 자동정지는 led재생이 끝나면 바로 원상태로 되돌릴것인가를 의미한다. 자동정지가 활성화되어있지 않은 경우에는 `Stop (P)` 를 눌러 마지막으로 입력한 위치로 되돌아올수 있다. 
-마지막으로 입력한 위치는 사용자가 직접 프레임슬라이더를 조작했을때 업데이트된다.
-
-재생버튼은 일시정지 역할도 한다. 누를때마다 정지하는게 거슬린다면 위 버튼에는 없지만 r 키로 처음부터 재생할수 있다.
+Play button also do pause. you can use "Rewind(r)" key to not pause and play again from start."
 
 오른쪽의 빠른 입력 버튼은 누르는거 이외에도 `PrintQ (Q)` 와 `PrintE (E)` 로 입력할수 있다. 저 내용물은 텍스트 에디터에서 일부분을 선택하고 `RegisterQ (Ctrl+Q)` 와 `RegisterE (Ctrl+E)` 를 눌러서 등록할 수 있다.
 
-밑의 상태바는 자동저장이나 저장 등의 이벤트와 오류 메시지가 출력되는데,
+In status bar, it shows events like save and error messages,
 
-![상태바](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu6_ko.png)
+![status bar](https://github.com/EX867/PositionWriter/blob/master/_image/pw2_htu/pw2_htu6_en.png)
 
-오류메시지는 보통 첫번째 오류만 표시되지만 텍스트 에디터에서 커서가 다른 오류 위에 있으면 그 오류가 표시된다.
+you can see other errors with clicking line which error is occurred.
 
 ### KeySound
 
