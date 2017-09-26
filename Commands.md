@@ -37,11 +37,33 @@ Set bpm to value from current line. It will not be changed until other bpm comma
 For example, if bpm is 120 then "delay 1/4" is same as "delay 500".<br>
 Default bpm is 120.
 
+## range commands  
+You can use `x1~x2` instead `x` for on and off.
+For example, you can enter `on 1~8 1~8 auto 3` to on all 8x8 pad white.
+
 ## comment
 > ```// write something```
 
 in 1.4, you cannot write // in middle of line. but in 2.0, you can write // like normal programming languages.
 
+# Unitor commands  
+## chain
+> `chain <c>`
+
+* <u>***c***</u> : chain number to change (c > 0)
+
+This is kind of macro...changes chain number without pressing chain button in keySound.  
+
+## mapping  
+> `mapping s|l <y> <x> <index>` 
+
+* <u>***y***</u> : y position of button (y > 0)
+* <u>***x***</u> : x position of button (x > 0)
+* <u>***index***</u> : multi mapping index to change (index >= 0)
+
+Changes multi mapping number remotely without pressing selected button several times. This only works in keySound, and if chain is changed, all multi mapping indexes are reset.
+
+# Removed in 2.0  
 ## ~~filename~~ (removed)
 **1.4 only. in 2.0, I used drag and drop to assign led file to button".**
 > ```filename <c> <y> <x> <loop> [<option>]```
