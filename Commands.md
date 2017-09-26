@@ -46,7 +46,9 @@ For example, you can enter `on 1~8 1~8 auto 3` to on all 8x8 pad white.
 
 in 1.4, you cannot write // in middle of line. but in 2.0, you can write // like normal programming languages.
 
-# Unitor commands  
+# Supported Unitor commands  
+You have to enable "ignore mc" to use these commands.
+
 ## chain
 > `chain <c>`
 
