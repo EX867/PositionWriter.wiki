@@ -37,7 +37,7 @@ Set bpm to value from current line. It will not be changed until other bpm comma
 For example, if bpm is 120 then "delay 1/4" is same as "delay 500".<br>
 Default bpm is 120.
 
-## range commands  
+## range command  
 You can use `x1~x2` instead `x` for on and off.
 For example, you can enter `on 1~8 1~8 auto 3` to on all 8x8 pad white.
 
