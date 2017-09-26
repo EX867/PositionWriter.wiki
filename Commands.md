@@ -63,6 +63,17 @@ This is kind of macro...changes chain number without pressing chain button in ke
 
 Changes multi mapping number remotely without pressing selected button several times. This only works in keySound, and if chain is changed, all multi mapping indexes are reset.
 
+## mc
+> `on mc <n> ...`
+
+* <u>***n***</u> : value of mc position (n > 0)
+
+This command is used to on and off chain buttons in Launchpad, this not works in PositionWriter for now. But aposotionWriter can read it, and just ignore. I will add mc position support later with custom midi mapping function.
+
+## rnd
+
+You can write rnd instead velocity number, this command means random velocity. In PositionWriter, this command oy works in keySound and in led editor, this will be displayed as text.
+
 # Removed in 2.0  
 ## ~~filename~~ (removed)
 **1.4 only. in 2.0, I used drag and drop to assign led file to button".**
