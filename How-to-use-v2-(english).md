@@ -165,6 +165,8 @@ In settings, you can edit shortcuts with this. that square is totally normal. Pr
 
 You can add images by drag and dropping image files into image boxes. Preview is not perfect, but it tells you how it looks like after build.<br>
 `android.jar` is required in skin builder. default path of it is `GlobalPath/External` and you can change it at `Path.xml` . If you installed sdk on your computer, copy android.jar from sdk and paste it to here, else just search it on google.<br>
+Or you can just drag and drop android.jar into PositionWriter's settings window.
+<br>
 **I don't know if jdk is required...test needed...**
 
 * **Projects window**
@@ -221,9 +223,9 @@ Modifiable options :
   * `text` : the content which will be printed when you press this key. You have to enter line change with `\n` , back slash with `\\` .
 other options like `ctrl` , `shift` are recommended to edit inside of PositionWriter.
 
-* **Preserving settings**
+* **Loading settings**
 
-Updating do not erase setting files, but if you uninstall it, settings file will be deleted too. If you don't want to delete it (or want to share your color schemes), cut and pasting `Settings.xml` , `Colors.xml` , `Shortcuts.xml` , `Path.xml` in `Install path/PositionWriter_[bit]/data` will work. What are they is their names.
+Updating do not erase setting files, but if you uninstall it, settings file will be deleted too. If you don't want to delete it (or want to share your color schemes), store `Settings.xml` , `Colors.xml` , `Shortcuts.xml` , `Path.xml` in `Install path/PositionWriter_[bit]/data` in other place, and drag and drop to PositionWriter's settings window later. What are they is their names.
 
 * **Midi.xml**
 
