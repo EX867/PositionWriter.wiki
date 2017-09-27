@@ -1,5 +1,5 @@
 # Available commands
-> *IT IS SIMPLE! There is only <u>**4**</u> commands in PositionWriter!*
+> *IT IS SIMPLE! This is all commands for PositionWriter!*
 
 ## on
 > ```on <y> <x> {auto <velc>}|<velc>|<htmlc>|{<velc> <htmlc>}```
