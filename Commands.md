@@ -24,7 +24,7 @@ Turns off LED in (x,y) poaition.
 > ```delay <time>|<fraction>```
 
 * <u>***time***</u> : delay in milliseconds (time > 0)
-* <u>***fraction***</u> : same as time,but it depends on bpm. (form = number/numberl
+* <u>***fraction***</u> : same as time,but it depends on bpm. (form = number/number)
 
 Make a time delay between up and down commands.
 
